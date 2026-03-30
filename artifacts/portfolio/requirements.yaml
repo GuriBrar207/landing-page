@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For premium smooth scroll, staggered reveals, and page entry animations"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to resolve tailwind class conflicts"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Deep dark premium abstract background with subtle glowing cyan and purple geometric wireframes, soft light leaks, high-end tech aesthetic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/avatar.png"
+    description: "Stylized minimalist professional male developer avatar or silhouette, neon cyber edge lighting, dark background, highly polished 3D render, subtle blue and purple hues"
+    aspect_ratio: "1:1"
+
+notes:
+  - "The application uses native CSS smooth scrolling for navigation."
+  - "The contact form uses a mocked TanStack Query mutation to simulate an API call since there is no backend."
